@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The best error message is the one that never shows up. — Thomas Fuchs
+> Code is like humor. When you have to explain it, it's bad. — Cory House
 
-_Last updated: 2026-11-29 02:52:34 UTC (2026-11-29 08:22:34 IST)_
+_Last updated: 2026-11-29 11:37:50 UTC (2026-11-29 17:07:50 IST)_
