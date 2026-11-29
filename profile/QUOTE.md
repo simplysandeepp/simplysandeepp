@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Code is like humor. When you have to explain it, it's bad. — Cory House
+> Move fast and don't break the build. — Sandeep
 
-_Last updated: 2026-11-29 11:37:50 UTC (2026-11-29 17:07:50 IST)_
+_Last updated: 2026-11-29 20:03:06 UTC (2026-11-30 01:33:06 IST)_
