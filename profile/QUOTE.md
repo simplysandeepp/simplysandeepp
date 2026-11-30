@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Move fast and don't break the build. — Sandeep
+> Ship small. Ship often. Ship green.
 
-_Last updated: 2026-11-29 20:03:06 UTC (2026-11-30 01:33:06 IST)_
+_Last updated: 2026-11-30 01:52:55 UTC (2026-11-30 07:22:55 IST)_
