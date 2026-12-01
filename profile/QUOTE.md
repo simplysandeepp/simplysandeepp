@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Programs must be written for people to read. — Harold Abelson
+> Simplicity is the soul of efficiency. — Austin Freeman
 
-_Last updated: 2026-12-01 01:20:29 UTC (2026-12-01 06:50:29 IST)_
+_Last updated: 2026-12-01 18:47:57 UTC (2026-12-02 00:17:57 IST)_
