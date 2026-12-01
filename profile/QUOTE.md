@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Move fast and don't break the build. — Sandeep
+> Programs must be written for people to read. — Harold Abelson
 
-_Last updated: 2026-11-30 11:12:38 UTC (2026-11-30 16:42:38 IST)_
+_Last updated: 2026-12-01 01:20:29 UTC (2026-12-01 06:50:29 IST)_
