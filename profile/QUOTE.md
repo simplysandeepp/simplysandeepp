@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Premature optimization is the root of all evil. — Donald Knuth
+> Cron doesn't sleep, and neither do good backends.
 
-_Last updated: 2026-12-03 17:54:47 UTC (2026-12-03 23:24:47 IST)_
+_Last updated: 2026-12-04 09:31:35 UTC (2026-12-04 15:01:35 IST)_
