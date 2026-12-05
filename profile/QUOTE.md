@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Latency is a feature — until it isn't.
+> The graph stays green when discipline stays daily.
 
-_Last updated: 2026-12-05 10:19:22 UTC (2026-12-05 15:49:22 IST)_
+_Last updated: 2026-12-05 19:07:26 UTC (2026-12-06 00:37:26 IST)_
