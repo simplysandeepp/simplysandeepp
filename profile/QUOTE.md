@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Move fast and don't break the build. — Sandeep
+> Talk is cheap. Show me the code. — Linus Torvalds
 
-_Last updated: 2026-12-06 09:59:46 UTC (2026-12-06 15:29:46 IST)_
+_Last updated: 2026-12-06 18:34:35 UTC (2026-12-07 00:04:35 IST)_
