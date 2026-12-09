@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Latency is a feature — until it isn't.
+> Cron doesn't sleep, and neither do good backends.
 
-_Last updated: 2026-12-09 07:30:10 UTC (2026-12-09 13:00:10 IST)_
+_Last updated: 2026-12-09 23:09:18 UTC (2026-12-10 04:39:18 IST)_
