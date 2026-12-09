@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Ship small. Ship often. Ship green.
+> Latency is a feature — until it isn't.
 
-_Last updated: 2026-12-08 22:14:26 UTC (2026-12-09 03:44:26 IST)_
+_Last updated: 2026-12-09 07:30:10 UTC (2026-12-09 13:00:10 IST)_
