@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Latency is a feature — until it isn't.
+> Simplicity is the soul of efficiency. — Austin Freeman
 
-_Last updated: 2026-12-13 22:39:53 UTC (2026-12-14 04:09:53 IST)_
+_Last updated: 2026-12-14 10:31:30 UTC (2026-12-14 16:01:30 IST)_
