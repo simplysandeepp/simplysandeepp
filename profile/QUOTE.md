@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Simplicity is the soul of efficiency. — Austin Freeman
+> Talk is cheap. Show me the code. — Linus Torvalds
 
-_Last updated: 2026-12-16 22:55:46 UTC (2026-12-17 04:25:46 IST)_
+_Last updated: 2026-12-17 03:04:01 UTC (2026-12-17 08:34:01 IST)_
