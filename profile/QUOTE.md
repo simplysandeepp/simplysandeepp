@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Ship small. Ship often. Ship green.
+> Programs must be written for people to read. — Harold Abelson
 
-_Last updated: 2026-12-18 13:40:38 UTC (2026-12-18 19:10:38 IST)_
+_Last updated: 2026-12-18 18:40:10 UTC (2026-12-19 00:10:10 IST)_
