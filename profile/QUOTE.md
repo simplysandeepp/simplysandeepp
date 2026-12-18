@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Programs must be written for people to read. — Harold Abelson
+> Make it work, make it right, make it fast. — Kent Beck
 
-_Last updated: 2026-12-18 18:40:10 UTC (2026-12-19 00:10:10 IST)_
+_Last updated: 2026-12-18 22:39:19 UTC (2026-12-19 04:09:19 IST)_
