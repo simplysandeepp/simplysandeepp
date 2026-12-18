@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Simplicity is the soul of efficiency. — Austin Freeman
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
 
-_Last updated: 2026-12-17 20:58:30 UTC (2026-12-18 02:28:30 IST)_
+_Last updated: 2026-12-18 00:15:34 UTC (2026-12-18 05:45:34 IST)_
