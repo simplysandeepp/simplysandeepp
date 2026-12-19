@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The graph stays green when discipline stays daily.
+> Code is like humor. When you have to explain it, it's bad. — Cory House
 
-_Last updated: 2026-12-19 13:54:08 UTC (2026-12-19 19:24:08 IST)_
+_Last updated: 2026-12-19 18:08:53 UTC (2026-12-19 23:38:53 IST)_
