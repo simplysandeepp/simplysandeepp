@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Code is like humor. When you have to explain it, it's bad. — Cory House
+> Ship small. Ship often. Ship green.
 
-_Last updated: 2026-12-19 18:08:53 UTC (2026-12-19 23:38:53 IST)_
+_Last updated: 2026-12-19 21:55:27 UTC (2026-12-20 03:25:27 IST)_
