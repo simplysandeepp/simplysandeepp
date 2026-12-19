@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Cron doesn't sleep, and neither do good backends.
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
 
-_Last updated: 2026-12-19 01:55:37 UTC (2026-12-19 07:25:37 IST)_
+_Last updated: 2026-12-19 07:32:33 UTC (2026-12-19 13:02:33 IST)_
