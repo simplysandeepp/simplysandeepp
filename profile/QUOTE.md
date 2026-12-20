@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Talk is cheap. Show me the code. — Linus Torvalds
+> Latency is a feature — until it isn't.
 
-_Last updated: 2026-12-20 16:57:50 UTC (2026-12-20 22:27:50 IST)_
+_Last updated: 2026-12-20 20:28:57 UTC (2026-12-21 01:58:57 IST)_
