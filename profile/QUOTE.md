@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The graph stays green when discipline stays daily.
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
 
-_Last updated: 2026-12-21 16:41:14 UTC (2026-12-21 22:11:14 IST)_
+_Last updated: 2026-12-21 23:28:27 UTC (2026-12-22 04:58:27 IST)_
