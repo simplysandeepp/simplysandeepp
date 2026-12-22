@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
+> Latency is a feature — until it isn't.
 
-_Last updated: 2026-12-21 23:28:27 UTC (2026-12-22 04:58:27 IST)_
+_Last updated: 2026-12-22 05:52:22 UTC (2026-12-22 11:22:22 IST)_
