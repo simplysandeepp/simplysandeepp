@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Code is like humor. When you have to explain it, it's bad. — Cory House
+> Make it work, make it right, make it fast. — Kent Beck
 
-_Last updated: 2026-12-22 20:14:45 UTC (2026-12-23 01:44:45 IST)_
+_Last updated: 2026-12-23 01:05:49 UTC (2026-12-23 06:35:49 IST)_
