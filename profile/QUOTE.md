@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Simplicity is the soul of efficiency. — Austin Freeman
+> Make it work, make it right, make it fast. — Kent Beck
 
-_Last updated: 2026-12-24 17:04:26 UTC (2026-12-24 22:34:26 IST)_
+_Last updated: 2026-12-24 21:56:04 UTC (2026-12-25 03:26:04 IST)_
