@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Make it work, make it right, make it fast. — Kent Beck
+> Latency is a feature — until it isn't.
 
-_Last updated: 2026-12-24 21:56:04 UTC (2026-12-25 03:26:04 IST)_
+_Last updated: 2026-12-25 02:12:24 UTC (2026-12-25 07:42:24 IST)_
