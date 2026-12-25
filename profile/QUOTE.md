@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Make it work, make it right, make it fast. — Kent Beck
+> Move fast and don't break the build. — Sandeep
 
-_Last updated: 2026-12-25 09:57:59 UTC (2026-12-25 15:27:59 IST)_
+_Last updated: 2026-12-25 17:06:06 UTC (2026-12-25 22:36:06 IST)_
