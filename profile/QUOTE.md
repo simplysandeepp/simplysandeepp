@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> First, solve the problem. Then, write the code. — John Johnson
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
 
-_Last updated: 2026-12-26 20:01:17 UTC (2026-12-27 01:31:17 IST)_
+_Last updated: 2026-12-26 23:28:21 UTC (2026-12-27 04:58:21 IST)_
