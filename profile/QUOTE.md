@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
+> Talk is cheap. Show me the code. — Linus Torvalds
 
-_Last updated: 2026-12-26 23:28:21 UTC (2026-12-27 04:58:21 IST)_
+_Last updated: 2026-12-27 04:45:59 UTC (2026-12-27 10:15:59 IST)_
