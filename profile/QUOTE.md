@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The graph stays green when discipline stays daily.
+> Premature optimization is the root of all evil. — Donald Knuth
 
-_Last updated: 2026-12-29 03:29:39 UTC (2026-12-29 08:59:39 IST)_
+_Last updated: 2026-12-29 12:04:11 UTC (2026-12-29 17:34:11 IST)_
