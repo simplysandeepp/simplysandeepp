@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The best error message is the one that never shows up. — Thomas Fuchs
+> Talk is cheap. Show me the code. — Linus Torvalds
 
-_Last updated: 2026-12-30 01:13:16 UTC (2026-12-30 06:43:16 IST)_
+_Last updated: 2026-12-30 09:03:09 UTC (2026-12-30 14:33:09 IST)_
