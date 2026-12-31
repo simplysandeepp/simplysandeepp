@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The graph stays green when discipline stays daily.
+> Talk is cheap. Show me the code. — Linus Torvalds
 
-_Last updated: 2026-12-31 11:58:12 UTC (2026-12-31 17:28:12 IST)_
+_Last updated: 2026-12-31 19:36:50 UTC (2027-01-01 01:06:50 IST)_
