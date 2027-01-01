@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Make it work, make it right, make it fast. — Kent Beck
+> The best error message is the one that never shows up. — Thomas Fuchs
 
-_Last updated: 2027-01-01 17:57:40 UTC (2027-01-01 23:27:40 IST)_
+_Last updated: 2027-01-01 23:20:08 UTC (2027-01-02 04:50:08 IST)_
