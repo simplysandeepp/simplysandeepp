@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> Premature optimization is the root of all evil. — Donald Knuth
+> Move fast and don't break the build. — Sandeep
 
-_Last updated: 2027-01-02 05:14:28 UTC (2027-01-02 10:44:28 IST)_
+_Last updated: 2027-01-02 13:12:16 UTC (2027-01-02 18:42:16 IST)_
