@@ -1,5 +1,5 @@
 # 💡 Dev Quote (auto-rotated hourly)
 
-> The best error message is the one that never shows up. — Thomas Fuchs
+> Premature optimization is the root of all evil. — Donald Knuth
 
-_Last updated: 2027-01-01 23:20:08 UTC (2027-01-02 04:50:08 IST)_
+_Last updated: 2027-01-02 05:14:28 UTC (2027-01-02 10:44:28 IST)_
